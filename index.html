@@ -2,106 +2,48 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#183b2c">
-  <meta name="description" content="Thoughtfully crafted African safari adventures. Explore Tanzania, Kenya, Botswana and beyond with Petrichor Adventures.">
-  <title>Petrichor Adventures — Find your wild</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Petrichor Adventures creates thoughtful private safaris across Africa.">
+  <title>Petrichor Adventures | African Safaris</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header" id="top">
-    <a class="brand" href="#top" aria-label="Petrichor Adventures home">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><path d="M5 31.5 16.8 13l6.1 9.2 4.4-6.7L37 31.5H5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m12 31.5 9.6-10.1 9.1 10.1M21 5v6m-3-3h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
-      <span class="brand-name">PETRICHOR <span>ADVENTURES</span></span>
-    </a>
-    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav"><span></span><span></span></button>
-    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
-      <a href="#safaris">Our safaris</a><a href="#journey">The journey</a><a href="#about">Our approach</a>
-      <a class="nav-cta" href="#plan">Plan your safari <span aria-hidden="true">↗</span></a>
+  <header class="header">
+    <a class="brand" href="index.html" aria-label="Petrichor Adventures home"><span class="brand-icon">PA</span><span>PETRICHOR<br><small>ADVENTURES</small></span></a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span><span class="sr-only">Menu</span></button>
+    <nav id="main-nav" class="nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="packages.html">Safari Packages</a><a href="custom-safari.html">Custom Safari</a><a href="itineraries.html">Itineraries</a><a href="booking.html">Booking</a><a href="travel-guide.html">Travel Guide</a><a href="blog.html">Blog</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a>
     </nav>
   </header>
 
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-image" role="img" aria-label="Elephants crossing the African savanna at golden hour"></div>
-      <div class="hero-shade"></div>
-      <div class="hero-content wrap">
-        <p class="eyebrow light"><span></span> AFRICA, AT YOUR OWN PACE</p>
-        <h1 id="hero-title">Find your<br><em>wild.</em></h1>
-        <p class="hero-copy">The kind of journey that stays with you long after the dust settles. Made personal, one remarkable day at a time.</p>
-        <a class="button button-light" href="#safaris">Explore our safaris <span aria-hidden="true">↓</span></a>
-      </div>
-      <div class="hero-note"><span class="note-line"></span><span>Wilderness, thoughtfully explored</span></div>
-      <div class="hero-count"><span>01</span> / 04</div>
+  <main>
+    <section class="hero home-hero">
+      <div class="hero-content"><p class="eyebrow light">PRIVATE AFRICAN SAFARIS</p><h1>Go deeper.<br><em>Come closer.</em></h1><p>Thoughtful journeys shaped around wildlife, people and the wild places that stay with you.</p><a class="button light" href="packages.html">Explore safaris</a></div>
+      <a class="hero-scroll" href="#welcome">Discover <span>↓</span></a>
     </section>
 
-    <section class="intro section-pad wrap" id="journey">
-      <div class="intro-kicker"><span class="eyebrow">A DIFFERENT KIND OF SAFARI</span><span class="kicker-line"></span></div>
-      <div class="intro-main">
-        <h2>More than a place<br>to <em>go.</em></h2>
-        <div class="intro-text"><p>It’s the hush before sunrise. The tracks in the sand. A welcome that feels like coming home. We create considered African journeys that bring you closer—to the land, its wildlife, and the people who call it home.</p><a class="text-link" href="#about">Get to know us <span aria-hidden="true">↗</span></a></div>
-      </div>
-      <div class="stats-row"><div><strong>4</strong><span>iconic destinations</span></div><div><strong>1:1</strong><span>personal trip planning</span></div><div><strong>100%</strong><span>made around you</span></div></div>
+    <section class="intro section" id="welcome">
+      <div><p class="eyebrow">WELCOME TO PETRICHOR</p><h2>Safari, with<br><em>meaning.</em></h2></div>
+      <div class="intro-copy"><p>We create private African journeys that move at a natural pace. Every safari is designed around you, while remaining grounded in local knowledge and respect for the wilderness.</p><a class="text-link" href="about.html">Our story <span>↗</span></a></div>
     </section>
 
-    <section class="safaris section-pad" id="safaris">
-      <div class="wrap">
-        <div class="section-heading"><div><p class="eyebrow">A LAND OF MANY STORIES</p><h2>Where will the<br><em>wild take you?</em></h2></div><p class="heading-aside">From the great migration to quiet delta waterways, find the safari that feels like yours.</p></div>
-        <div class="destination-grid">
-          <article class="destination-card card-large">
-            <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1400&q=85" alt="Elephants walking through a sunlit African landscape" loading="lazy">
-            <div class="card-gradient"></div><span class="card-index">01 / TANZANIA</span><div class="card-info"><div><h3>The Serengeti<br>& Ngorongoro</h3><p>Endless plains, unforgettable encounters.</p></div><a href="#plan" class="round-link" aria-label="Plan a Tanzania safari">↗</a></div>
-          </article>
-          <article class="destination-card">
-            <img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1100&q=85" alt="Giraffe standing in the African savanna" loading="lazy">
-            <div class="card-gradient"></div><span class="card-index">02 / KENYA</span><div class="card-info"><div><h3>Kenya’s<br>wild heart</h3><p>Big skies and vibrant cultures.</p></div><a href="#plan" class="round-link" aria-label="Plan a Kenya safari">↗</a></div>
-          </article>
-          <article class="destination-card">
-            <img src="https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=1100&q=85" alt="Safari vehicle viewing wildlife on the plains" loading="lazy">
-            <div class="card-gradient"></div><span class="card-index">03 / BOTSWANA</span><div class="card-info"><div><h3>The Okavango<br>Delta</h3><p>Waterways, wilderness, wonder.</p></div><a href="#plan" class="round-link" aria-label="Plan a Botswana safari">↗</a></div>
-          </article>
-          <article class="destination-card card-wide">
-            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1300&q=85" alt="A dramatic sunset over a remote landscape" loading="lazy">
-            <div class="card-gradient"></div><span class="card-index">04 / SOUTHERN AFRICA</span><div class="card-info"><div><h3>Beyond the<br>ordinary</h3><p>Namibia, South Africa and the road less travelled.</p></div><a href="#plan" class="round-link" aria-label="Plan a Southern Africa safari">↗</a></div>
-          </article>
-        </div>
-        <p class="image-note">Destinations and itineraries are tailored to your dates, interests, and travel style.</p>
+    <section class="section destinations-section"><div class="section-heading"><div><p class="eyebrow">CHOOSE YOUR WILDERNESS</p><h2>Destinations</h2></div><a class="text-link" href="destinations.html">View all destinations <span>→</span></a></div>
+      <div class="cards three">
+        <article class="image-card"><img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?auto=format&fit=crop&w=1000&q=85" alt="Elephants in Tanzania"><div class="card-overlay"><small>01 — TANZANIA</small><h3>Serengeti &amp; Ngorongoro</h3><a href="destinations.html">Discover <span>↗</span></a></div></article>
+        <article class="image-card"><img src="https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?auto=format&fit=crop&w=1000&q=85" alt="Wildlife in Kenya"><div class="card-overlay"><small>02 — KENYA</small><h3>Maasai Mara &amp; beyond</h3><a href="destinations.html">Discover <span>↗</span></a></div></article>
+        <article class="image-card"><img src="https://images.unsplash.com/photo-1534177616072-ef7dc120449d?auto=format&fit=crop&w=1000&q=85" alt="Botswana safari landscape"><div class="card-overlay"><small>03 — BOTSWANA</small><h3>Okavango Delta</h3><a href="destinations.html">Discover <span>↗</span></a></div></article>
       </div>
     </section>
 
-    <section class="quote-band" aria-label="Our guiding belief"><div class="quote-mark">“</div><blockquote>The best journeys don’t just show you the world.<br><em>They change the way you see it.</em></blockquote><span class="quote-rule"></span><p>THE PETRICHOR WAY</p></section>
+    <section class="feature-strip"><div class="feature-image"></div><div class="feature-copy"><p class="eyebrow light">WHY PETRICHOR</p><h2>Designed slowly.<br><em>Remembered always.</em></h2><div class="features"><div><span>01</span><p><strong>Private &amp; personal</strong><br>Every detail is shaped around your interests and pace.</p></div><div><span>02</span><p><strong>Local insight</strong><br>Regional knowledge turns a trip into a richer experience.</p></div><div><span>03</span><p><strong>Responsible travel</strong><br>Wildlife welfare and local communities guide our choices.</p></div></div><a class="button light" href="custom-safari.html">Build a custom safari</a></div></section>
 
-    <section class="approach section-pad wrap" id="about">
-      <div class="approach-image"><img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=1200&q=85" alt="Sunlight filtering through an ancient forest canopy" loading="lazy"><span class="image-caption">TRAVEL WITH A LIGHTER FOOTPRINT</span></div>
-      <div class="approach-copy"><p class="eyebrow">TRAVEL WITH INTENTION</p><h2>Rooted in place.<br><em>Open to wonder.</em></h2><p>We believe a meaningful safari should give back as much as it gives you. Our approach puts local knowledge, thoughtful pacing, and respect for wild places at the heart of every plan.</p><div class="principles"><div><span>01</span><p><strong>Local, always</strong><br>Knowledgeable guides and locally rooted experiences.</p></div><div><span>02</span><p><strong>Made for you</strong><br>Your pace, your interests, your kind of adventure.</p></div><div><span>03</span><p><strong>Wildlife first</strong><br>Respectful encounters with room for nature to lead.</p></div></div><a class="text-link" href="#plan">Let’s plan something meaningful <span aria-hidden="true">↗</span></a></div>
-    </section>
-
-    <section class="plan-section" id="plan">
-      <div class="plan-image" role="img" aria-label="A peaceful view across the African wilderness"></div>
-      <div class="plan-panel"><p class="eyebrow light">YOUR STORY STARTS HERE</p><h2>Let’s make it<br><em>unforgettable.</em></h2><p class="plan-lede">Tell us a little about the safari you’re dreaming of. A real person will help you shape the details.</p>
-        <form id="inquiry-form">
-          <div class="form-row"><label>Your name<input name="name" autocomplete="name" placeholder="How should we address you?" required></label><label>Email address<input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label></div>
-          <div class="form-row"><label>Where would you like to go?<select name="destination" required><option value="" disabled selected>Choose a destination</option><option>Tanzania</option><option>Kenya</option><option>Botswana</option><option>Namibia</option><option>South Africa</option><option>Not sure yet</option></select></label><label>When are you thinking?<input name="dates" placeholder="Month or season"></label></div>
-          <label>What would make this trip yours?<textarea name="message" rows="3" placeholder="Wildlife you love, who’s coming, the feeling you’re after…"></textarea></label>
-          <button class="button button-light submit-button" type="submit">Start planning <span aria-hidden="true">↗</span></button>
-          <p class="form-note" id="form-note">Submitting opens a pre-filled email in your email app. No details are sent from this website.</p>
-        </form>
-      </div>
-    </section>
-
-    <section class="faq-section section-pad wrap" aria-labelledby="faq-title"><div class="faq-heading"><p class="eyebrow">A FEW GOOD QUESTIONS</p><h2 id="faq-title">Before you<br><em>set off.</em></h2><p>Every trip is different. Here are a few helpful starting points.</p></div><div class="faq-list">
-      <details><summary>Can you tailor a safari to my budget and dates?<span aria-hidden="true">+</span></summary><p>Yes. Share your preferred dates, group size, and rough budget in the inquiry form, and your trip can be shaped around them.</p></details>
-      <details><summary>When is the best time to go?<span aria-hidden="true">+</span></summary><p>It depends on the destination and what you hope to experience. We’ll help you consider seasons, wildlife movements, weather, and availability as you plan.</p></details>
-      <details><summary>Can I combine more than one country?<span aria-hidden="true">+</span></summary><p>Multi-country journeys can be arranged. Tell us which places you have in mind and we can explore a practical route together.</p></details>
-      <details><summary>How do I get started?<span aria-hidden="true">+</span></summary><p>Send an inquiry with a few details about your dream trip. The form opens a message in your email app so you can review it before sending.</p></details>
-    </div></section>
+    <section class="quote section"><p class="eyebrow">THE JOURNEY HOME</p><blockquote>“The wild has a way of<br><em>bringing us back to ourselves.”</em></blockquote></section>
   </main>
 
-  <footer class="site-footer"><div class="footer-main wrap"><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><path d="M5 31.5 16.8 13l6.1 9.2 4.4-6.7L37 31.5H5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m12 31.5 9.6-10.1 9.1 10.1M21 5v6m-3-3h6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span><span class="brand-name">PETRICHOR <span>ADVENTURES</span></span></a><p>Made for the moments<br>that move you.</p><a class="footer-link" href="#plan">Start planning <span aria-hidden="true">↗</span></a></div><div class="footer-bottom wrap"><span>© <span id="year">2026</span> Petrichor Adventures</span><span>Travel thoughtfully. Leave only footprints.</span><a href="#top">Back to top ↑</a></div></footer>
+  <footer class="footer"><div class="footer-top"><div><a class="brand footer-brand" href="index.html"><span class="brand-icon">PA</span><span>PETRICHOR<br><small>ADVENTURES</small></span></a><p>Journeys that stay with you.</p></div><nav aria-label="Footer navigation"><a href="about.html">About</a><a href="packages.html">Packages</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></nav><a class="footer-action" href="booking.html">Plan your safari <span>↗</span></a></div><div class="footer-bottom"><span>© <span id="year"></span> Petrichor Adventures</span><span>Travel gently. Wonder deeply.</span></div></footer>
 </body>
 </html>
